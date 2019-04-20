@@ -6,6 +6,7 @@ to be a simple and friendly app
 ### system  
 control the other packages
 ### compiler  
+[compiler](https://github.com/saltyERROR/groupy/wiki/Compiler)  
 compile source file
 ### runtime  
 run object file
