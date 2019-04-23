@@ -4,8 +4,8 @@ tokenize source code
 # Parser  
 make tokens into syntax tree  
 ## algorithm  
-### lalr(k)  
-### mlr(1)  
+### mlr(k)  
+merged left-to-right rightmost derivation  
 # Optimizer  
 optimize syntax tree by reducing nodes  
 # Builder  
