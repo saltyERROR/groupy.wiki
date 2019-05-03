@@ -1,6 +1,10 @@
 Welcome to the groupy wiki!  
-# goal  
-to be a simple and friendly app  
+# copyright  
+Copyright (c) Testa 2019
+
+everyone can use it after accepting user_policy.
+# policy  
+simple and friendly  
 # usage  
 1_ download this  
 2_ open editor and write source code  
