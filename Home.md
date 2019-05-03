@@ -1,4 +1,3 @@
-![](sozai_cman_jp_20190504002542.png)
 Welcome to the groupy wiki!  
 # copyright  
 **Copyright (c) Testa 2019**
