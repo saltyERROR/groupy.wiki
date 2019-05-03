@@ -1,10 +1,12 @@
 Welcome to the groupy wiki!  
 # copyright  
-**Copyright (c) Testa 2019**  
+**Copyright (c) Testa 2019**
+  
 Open Source: Everyone can  
 - use it for free.  
 - join us and design it.  
 - distribute it with copyright.  
+
 here: details of the user policy  
 # policy  
 **simple** and **friendly**  
